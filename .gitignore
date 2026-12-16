@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+# drafts and backups contain store data; keep the sample only
+*.csv
+!examples/*.csv

@@ -1,0 +1,17 @@
+{
+  "name": "shopify-ai-tag-cleaner",
+  "version": "1.0.0",
+  "description": "Find duplicate and misspelled Shopify product tags, review a CSV of renames, and apply only the rows you approve, without breaking tag-based collections.",
+  "main": "src/index.js",
+  "bin": { "satc": "bin/satc.js" },
+  "files": ["src", "bin", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["shopify", "product-tags", "smart-collections", "data-cleanup", "claude", "ai", "shopify-admin-api", "catalog"],
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "homepage": "https://github.com/Ecom-Swift-LLC/shopify-ai-tag-cleaner",
+  "repository": { "type": "git", "url": "git+https://github.com/Ecom-Swift-LLC/shopify-ai-tag-cleaner.git" },
+  "bugs": { "url": "https://github.com/Ecom-Swift-LLC/shopify-ai-tag-cleaner/issues" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.21.0" }
+}

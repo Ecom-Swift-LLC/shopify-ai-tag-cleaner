@@ -1,0 +1,6 @@
+﻿approve,old_tag,new_tag,kind,products,status,notes
+,cotton,Cotton,case-or-spacing,1,proposed,
+,Hoodies,Hoodie,plural,1,proposed,
+,Summer Sale,summer-sale,punctuation,1,proposed,"check: adding ""summer-sale"" can change what is in Summer Sale"
+,t shirt,T-Shirt,punctuation,1,proposed,
+,gray,Grey,ai,1,blocked,blocked: a collection condition uses this tag (Grey edit); reason given: US and UK spelling
